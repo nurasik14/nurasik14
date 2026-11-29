@@ -1,211 +1,223 @@
 {
   "source": "wakatime",
-  "generated": "2026-11-22T14:00:18+00:00",
+  "generated": "2026-11-29T14:00:44+00:00",
   "timezone": "Asia/Hong_Kong",
   "range": {
-    "start": "2026-11-15",
-    "end": "2026-11-21",
+    "start": "2026-11-22",
+    "end": "2026-11-28",
     "days": 7
   },
-  "total_seconds": 69572,
-  "daily_average_seconds": 9939,
+  "total_seconds": 102046,
+  "daily_average_seconds": 14578,
   "active_days": 7,
   "categories": [
     {
       "name": "AI Coding",
-      "seconds": 69573,
-      "percent": 100.0
+      "seconds": 95742,
+      "percent": 93.8
+    },
+    {
+      "name": "Coding",
+      "seconds": 6305,
+      "percent": 6.2
     }
   ],
   "projects": [
     {
-      "name": "logisim-16bit-processor",
-      "seconds": 12846,
-      "percent": 18.5
+      "name": "nvim",
+      "seconds": 29026,
+      "percent": 28.4
     },
     {
-      "name": "pygym",
-      "seconds": 9785,
-      "percent": 14.1
+      "name": "overnight",
+      "seconds": 15903,
+      "percent": 15.6
+    },
+    {
+      "name": "hackathon-scout",
+      "seconds": 8307,
+      "percent": 8.1
     },
     {
       "name": "overworld-hyprland",
-      "seconds": 7096,
-      "percent": 10.2
+      "seconds": 6735,
+      "percent": 6.6
     },
     {
-      "name": "scratch",
-      "seconds": 6747,
-      "percent": 9.7
+      "name": "Today",
+      "seconds": 5269,
+      "percent": 5.2
     },
     {
       "name": "nurasik12",
-      "seconds": 5767,
-      "percent": 8.3
-    },
-    {
-      "name": "nurasik14",
-      "seconds": 5327,
-      "percent": 7.7
-    },
-    {
-      "name": "ProgressDoc",
-      "seconds": 5165,
-      "percent": 7.4
-    },
-    {
-      "name": "quint",
-      "seconds": 3960,
-      "percent": 5.7
-    },
-    {
-      "name": "hypr-fresh",
-      "seconds": 3663,
-      "percent": 5.3
-    },
-    {
-      "name": "alu_eq",
-      "seconds": 3372,
-      "percent": 4.8
-    },
-    {
-      "name": "scripts",
-      "seconds": 2157,
-      "percent": 3.1
+      "seconds": 5258,
+      "percent": 5.2
     },
     {
       "name": "Unknown Project",
-      "seconds": 1268,
-      "percent": 1.8
+      "seconds": 4094,
+      "percent": 4.0
+    },
+    {
+      "name": "apothecary-hyprland",
+      "seconds": 3818,
+      "percent": 3.7
+    },
+    {
+      "name": "papers",
+      "seconds": 3774,
+      "percent": 3.7
+    },
+    {
+      "name": "scratch",
+      "seconds": 3500,
+      "percent": 3.4
+    },
+    {
+      "name": "Acne",
+      "seconds": 2399,
+      "percent": 2.4
+    },
+    {
+      "name": "scripts",
+      "seconds": 2379,
+      "percent": 2.3
     },
     {
       "name": "Other",
-      "seconds": 2332,
-      "percent": 3.4
+      "seconds": 11488,
+      "percent": 11.3
     }
   ],
   "languages": [
     {
       "name": "Markdown",
-      "seconds": 27936,
-      "percent": 40.2
+      "seconds": 32195,
+      "percent": 31.5
+    },
+    {
+      "name": "Lua",
+      "seconds": 16133,
+      "percent": 15.8
     },
     {
       "name": "Python",
-      "seconds": 17186,
-      "percent": 24.7
-    },
-    {
-      "name": "Bash",
-      "seconds": 4337,
-      "percent": 6.2
-    },
-    {
-      "name": "QML",
-      "seconds": 1653,
-      "percent": 2.4
+      "seconds": 9562,
+      "percent": 9.4
     },
     {
       "name": "Text",
-      "seconds": 1533,
-      "percent": 2.2
+      "seconds": 5787,
+      "percent": 5.7
     },
     {
-      "name": "JavaScript",
-      "seconds": 894,
-      "percent": 1.3
+      "name": "Bash",
+      "seconds": 4347,
+      "percent": 4.3
+    },
+    {
+      "name": "QML",
+      "seconds": 3583,
+      "percent": 3.5
     },
     {
       "name": "JSON",
-      "seconds": 835,
-      "percent": 1.2
+      "seconds": 2893,
+      "percent": 2.8
     },
     {
-      "name": "Image (png)",
-      "seconds": 209,
+      "name": "JavaScript",
+      "seconds": 323,
       "percent": 0.3
     },
     {
-      "name": "INI",
-      "seconds": 146,
-      "percent": 0.2
-    },
-    {
-      "name": "CSS",
-      "seconds": 106,
-      "percent": 0.2
+      "name": "BibTeX",
+      "seconds": 58,
+      "percent": 0.1
     },
     {
       "name": "Other",
-      "seconds": 14739,
-      "percent": 21.2
+      "seconds": 27113,
+      "percent": 26.6
     }
   ],
   "editors": [
     {
-      "name": "Hermes",
-      "seconds": 44199,
-      "percent": 63.5
-    },
-    {
       "name": "Claude Code",
-      "seconds": 17005,
-      "percent": 24.4
+      "seconds": 56457,
+      "percent": 55.3
     },
     {
       "name": "Hermes Agent",
-      "seconds": 8368,
-      "percent": 12.0
+      "seconds": 35708,
+      "percent": 35.0
+    },
+    {
+      "name": "Neovim",
+      "seconds": 8641,
+      "percent": 8.5
+    },
+    {
+      "name": "Hermes",
+      "seconds": 843,
+      "percent": 0.8
+    },
+    {
+      "name": "Antigravity CLI",
+      "seconds": 398,
+      "percent": 0.4
     }
   ],
   "days": [
     {
-      "date": "2026-11-15",
-      "seconds": 10405,
+      "date": "2026-11-22",
+      "seconds": 27607,
       "categories": {
-        "AI Coding": 10405
+        "AI Coding": 27607
       }
     },
     {
-      "date": "2026-11-16",
-      "seconds": 15155,
+      "date": "2026-11-23",
+      "seconds": 1000,
       "categories": {
-        "AI Coding": 15155
+        "AI Coding": 1000
       }
     },
     {
-      "date": "2026-11-17",
-      "seconds": 19021,
+      "date": "2026-11-24",
+      "seconds": 3205,
       "categories": {
-        "AI Coding": 19021
+        "AI Coding": 3205
       }
     },
     {
-      "date": "2026-11-18",
-      "seconds": 11520,
+      "date": "2026-11-25",
+      "seconds": 21789,
       "categories": {
-        "AI Coding": 11520
+        "AI Coding": 19591,
+        "Coding": 2198
       }
     },
     {
-      "date": "2026-11-19",
-      "seconds": 4130,
+      "date": "2026-11-26",
+      "seconds": 32426,
       "categories": {
-        "AI Coding": 4130
+        "AI Coding": 28319,
+        "Coding": 4107
       }
     },
     {
-      "date": "2026-11-20",
-      "seconds": 581,
+      "date": "2026-11-27",
+      "seconds": 8427,
       "categories": {
-        "AI Coding": 581
+        "AI Coding": 8427
       }
     },
     {
-      "date": "2026-11-21",
-      "seconds": 8760,
+      "date": "2026-11-28",
+      "seconds": 7592,
       "categories": {
-        "AI Coding": 8760
+        "AI Coding": 7592
       }
     }
   ]
