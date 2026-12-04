@@ -14,15 +14,15 @@ export const PROFILE = {
   avatar: 'https://avatars.githubusercontent.com/u/76750044?v=4',
   monogram: 'NS',
   // Not shown on the page (the bio says it); kept as the one-line role.
-  role: 'first-year CS student, City University of Hong Kong',
+  role: 'aspiring embodied AI engineer; first-year CS student, City University of Hong Kong',
   school: 'City University of Hong Kong',
   degree: 'BSc CS 2026-2030',
   location: 'Hong Kong',
   // The sidebar pill shows this with " · " in place of ", ".
   status: 'open to AI/ML internships, summer 2027',
-  focus: ['LLM agents', 'retrieval & evals', 'multilingual NLP'],
+  focus: ['LLM agents', 'embodied AI', 'retrieval & evals'],
   // Sidebar bio, short like a GitHub bio (the lede, trimmed).
-  bio: 'First-year CS student at City University of Hong Kong, on a full scholarship. I build LLM systems: hybrid retrieval, agents that call tools, and the evals that measure them.',
+  bio: 'Aspiring embodied AI engineer: LLM agents today, robots tomorrow. First-year CS student at City University of Hong Kong on a full scholarship. I build agents that call tools, hybrid retrieval, and the evals that measure them.',
   // The intro paragraph in the README.md panel, above the "now" list and fig. 1.
   intro:
     'I keep the training logs to prove what my models did: fig. 1 is two DQN variants learning Flappy Bird from reward alone. Every number on this page comes from a log, a repo or a certificate, and work that is not measured yet says so.',
@@ -40,6 +40,8 @@ export const PROFILE = {
 
 /* ---- now: the "### now" list in the README.md panel --------------- */
 export const NOW = [
+  'Heading for embodied AI: agents first, then models, then vision and robotics',
+  'Planning a Raspberry Pi robot pet; v0 is a camera that recognizes me and reacts',
   'Building a Kazakh retriever to beat the KazQAD baseline',
   'Building a voice layer for my agent setup: Hermes as the brain, Claude Code as the hands, streaming STT/TTS as the voice, steerable mid-task',
   'CS freshman at CityU (linear algebra, probability, algorithms)',
@@ -146,7 +148,7 @@ export const PROJECTS = [
     id: 'overworld',
     name: 'overworld-hyprland',
     status: 'complete',
-    result: '19 stars on GitHub',
+    result: '20 stars on GitHub',
     stack: ['qml', 'quickshell', 'hyprland'],
     description:
       'Minecraft as a Linux desktop: hotbar workspaces, creative-inventory launcher, advancement toasts, chat commands, an F3 screen, real weather and day/night.',
@@ -160,6 +162,43 @@ export const PROJECTS = [
       repo: 'nurasik14/overworld-hyprland',
     },
     stats: { empty: 'desktop theme, no benchmark', note: 'Screenshots and install steps are in the repo.' },
+  },
+  {
+    id: 'claimmap',
+    name: 'claimmap',
+    status: 'complete',
+    // From the repo README (measured on the RTX 4050 laptop, hackathon 2026-11-14).
+    result: 'live-pitch drift alert: median 4.1 s; 76 tests pass',
+    stack: ['python', 'fastapi', 'claude api', 'faster-whisper'],
+    description:
+      'Built in one day at an investor-judged hackathon: pulls every claim out of a pitch deck, checks the arithmetic and searches the web for each claim, draws what the deal rests on as a map, and flags when a live pitch contradicts the deck.',
+    inputFile: 'pipeline.yaml',
+    input: {
+      modes: ['deck', 'live pitch', 'both'],
+      stt: 'faster-whisper small.en (local, CUDA)',
+      checks: ['arithmetic', 'web search with source urls'],
+      output: 'claim map + one-page memo',
+      repo: 'nurasik14/claimmap',
+    },
+    stats: { empty: 'see the repo README', note: '23 s of speech transcribed in 0.35-0.69 s; deck analysis 19-29 s without web checks.' },
+  },
+  {
+    id: 'mochi',
+    name: 'mochi_pi',
+    status: 'running',
+    result: 'planning only; no code or results yet',
+    stack: ['raspberry pi', 'yolo', 'local llms'],
+    description:
+      'The first step toward my robot pet: an AI desk pet on a Raspberry Pi 5 that sees, talks and remembers, with the mic and camera kept offline and the LLM brain falling back from Pi to laptop GPU to cloud.',
+    inputFile: 'plan.yaml',
+    input: {
+      v0: 'pi + camera recognizes me and reacts',
+      v1: 'llm brain that talks and remembers',
+      v2: 'wheels; follows me',
+      vision: ['yolo26n (ncnn)', 'yunet + sface'],
+      repo: 'nurasik14/mochi-pi',
+    },
+    stats: { empty: 'nothing built yet', note: 'The repo holds the plan, hardware list and design decisions.' },
   },
   {
     id: 'lastfm',

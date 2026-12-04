@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="https://nurasik14.github.io/nurasik14/">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=1000&color=F0B35A&center=true&vCenter=true&width=560&height=32&lines=LLM+agents+that+call+real+tools;RL+agents+that+learn+from+reward+alone;Retrieval+for+Kazakh%2C+a+low-resource+language;Hyprland+desktops+nobody+asked+for" alt="LLM agents, RL, Kazakh retrieval, Hyprland desktops">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=1000&color=F0B35A&center=true&vCenter=true&width=560&height=32&lines=Aspiring+Embodied+AI+engineer;LLM+agents+today%2C+robots+tomorrow;LLM+agents+that+call+real+tools;RL+agents+that+learn+from+reward+alone;Hyprland+desktops+nobody+asked+for" alt="Aspiring Embodied AI engineer: LLM agents today, robots tomorrow">
   </a>
 </p>
 
@@ -18,6 +18,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/based_in-Hong_Kong-111316?style=flat-square&labelColor=191c21" alt="based in Hong Kong">
   <img src="https://img.shields.io/badge/CS-CityUHK_'30-111316?style=flat-square&labelColor=191c21" alt="CS at City University of Hong Kong, class of 2030">
+  <img src="https://img.shields.io/badge/aiming_for-Embodied_AI-82aed6?style=flat-square&labelColor=191c21" alt="aiming for Embodied AI">
   <img src="https://img.shields.io/badge/open_to-AI%2FML_internships_%C2%B7_summer_2027-f0b35a?style=flat-square&labelColor=191c21" alt="open to AI/ML internships, summer 2027">
   <img src="https://komarev.com/ghpvc/?username=nurasik14&label=profile+views&style=flat-square&color=82aed6&labelColor=191c21" alt="profile views">
 </p>
@@ -30,21 +31,28 @@
 name:    Nurassyl Serikov              # a.k.a. Nurasik
 route:   Taraz, Kazakhstan -> Hong Kong
 study:   BSc Computer Science @ City University of Hong Kong   # 2026-2030, full scholarship
-focus:   [LLM agents & tool use, retrieval (RAG), reinforcement learning]
+aim:     embodied AI engineer          # AI that perceives, reasons and acts in the physical world
+focus:   [LLM agents & tool use, reinforcement learning, vision on small hardware]
 speaks:  [kazakh, russian, english]
 status:  open to AI/ML internships for summer 2027
 ```
 
-- **Building:** a Kazakh retriever meant to beat the published KazQAD baselines, a voice layer for my agent setup, MCP servers that give agents real tools, and a Minecraft-themed Linux desktop.
+- **Building:** LLM agents that call real tools (MCP servers, a voice layer for my agent setup), a Kazakh retriever meant to beat the published KazQAD baselines, and the plan for a Raspberry Pi robot pet.
 - **How I work:** I run Hermes Agent as my orchestrator and hand coding to Claude Code, and I keep the logs. If one of my READMEs has a number, a training run or an eval produced it.
 - **Learning:** linear algebra, probability and algorithms at CityU, and how transformers work under the hood.
 - **Olympiads:** International AI Olympiad (FAIO) bronze 2025 · StemCo Global Sciences gold 2025 · Iranian Geometry Olympiad bronze 2024.
 
 ## `$ cat goals.md`
 
-I want language models to work as well in Kazakh as they do in English. Low-resource languages get
-worse retrieval, worse evals and fewer datasets, and I want to fix a piece of that. Alongside it, I
-build agents that do useful work with real tools and leave logs you can check.
+I want to become an **embodied AI engineer**: someone who builds AI that perceives, reasons and acts in
+the physical world. My route there has three steps:
+
+1. **Agents** (now): LLM agents that do useful work with real tools and leave logs you can check.
+2. **Models**: understanding and improving the models themselves, research-engineer style.
+3. **Bodies**: multimodal models, vision and robotics, i.e. robot learning.
+
+The dream project is my own robot pet. Along the way I also want language models to work as well in
+Kazakh as they do in English, so my agents and robots can speak my language too.
 
 - [x] Get into CityU on a full scholarship
 - [x] Train a DQN agent from reward alone and publish the curves
@@ -53,6 +61,8 @@ build agents that do useful work with real tools and leave logs you can check.
 - [ ] Land an ML/AI internship for summer 2027
 - [ ] Write up the retrieval results as a first paper or workshop submission
 - [ ] Turn my agent setup into an always-on coworker I can talk to (below)
+- [ ] Robot pet v0: a Raspberry Pi + camera that recognizes me and reacts (winter break 2026-27)
+- [ ] Join a CityU research lab or reading group
 
 ### Next build: a voice for my agents
 
@@ -81,17 +91,31 @@ mid-task to change direction without starting over.
 - [ ] Proactive updates: it speaks up when a long task finishes or needs approval, not only when asked.
 - [ ] Long-running memory: older turns get compressed into a running task summary so the session can last for days.
 
+### Long-term build: a robot pet
+
+```text
+ v0  eyes    Raspberry Pi + camera: recognizes me and reacts        <- winter break 2026-27
+ v1  brain   an LLM agent that talks and remembers (the voice layer above)
+ v2  legs    a wheeled robot kit that follows me around
+```
+
+The hardware, privacy and "brain tier" plan (Pi -> laptop GPU -> cloud) is in
+[mochi-pi](https://github.com/nurasik14/mochi-pi). No code yet; nothing there is built or measured.
+
 ## `$ ls ~/projects`
 
 | project | what it does | stack |
 |:--|:--|:--|
 | [**overworld-hyprland**](https://github.com/nurasik14/overworld-hyprland) <img src="https://img.shields.io/github/stars/nurasik14/overworld-hyprland?style=flat-square&color=f0b35a&labelColor=191c21&label=stars" alt="stars"> | Minecraft as a Linux desktop: hotbar workspaces, creative-inventory launcher, advancement toasts, real weather and day/night | QML, Quickshell, Hyprland |
+| [**claimmap**](https://github.com/nurasik14/claimmap) | One-day hackathon build: maps every claim in a pitch deck, fact-checks it, and flags live-pitch contradictions (median 4.1 s, local Whisper) | Python, FastAPI, Claude, faster-whisper |
+| [**CityUHK_job_scraper**](https://github.com/nurasik14/CityUHK_job_scraper) | Job recommender for CityU students: BM25 + bge-m3 hybrid search, test nDCG@10 0.641 -> 0.754 on my 100-query benchmark; Claude drafts cover letters | Python, FastAPI, Ollama, Claude |
+| [**FlappyBird-RL**](https://github.com/nurasik14/FlappyBird-RL) | Double vs Dueling DQN. Best reward 53.1 after 168,126 episodes | PyTorch, Gymnasium |
+| [**mochi-pi**](https://github.com/nurasik14/mochi-pi) | Plan for an AI desk pet on a Raspberry Pi 5 that sees, talks and remembers locally (planning only, no code) | Raspberry Pi, YOLO, local LLMs |
 | [**Apothecaries-quests**](https://github.com/nurasik14/Apothecaries-quests) | Self-hosted quest journal: an LLM writes three real-life quests sized to your energy | TypeScript, Bun, Hono, Svelte |
 | [**lastfm-taste-mcp**](https://github.com/nurasik14/lastfm-taste-mcp) | Read-only MCP server that lets an agent explore your Last.fm listening history | Python, MCP |
-| [**FlappyBird-RL**](https://github.com/nurasik14/FlappyBird-RL) | Double vs Dueling DQN. Best reward 53.1 after 168,126 episodes | PyTorch, Gymnasium |
 | [**OllamaSearch**](https://github.com/nurasik14/OllamaSearch) | Web search for a local LLM: native tool calling vs my own tool on self-hosted SearXNG | Python, Ollama, SearXNG |
 | [**Kazakh-RAG**](https://github.com/nurasik14/Kazakh-RAG) | Question answering over a Kazakh corpus, starting with a retriever (design phase) | Python, Hugging Face |
-| [**CityUHK_job_scraper**](https://github.com/nurasik14/CityUHK_job_scraper) | Scrapes CityU internship and student-helper boards; Claude rates each job against what you want | Python, Claude, Ollama |
+| [**pygym**](https://github.com/nurasik14/pygym) | Team course project on PyPI (`pygym-cityu`): practise one Python function at a time; I added error-aware tips | Python, Ollama |
 | [**apothecary-hyprland-conf**](https://github.com/nurasik14/apothecary-hyprland-conf) | Switchable Hyprland theme from *The Apothecary Diaries*, with live light/dark | QML, Bash |
 
 ## `$ stack --list`
