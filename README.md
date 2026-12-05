@@ -37,7 +37,7 @@ speaks:  [kazakh, russian, english]
 status:  open to AI/ML internships for summer 2027
 ```
 
-- **Building:** LLM agents that call real tools (MCP servers, a voice layer for my agent setup), a Kazakh retriever meant to beat the published KazQAD baselines, and the plan for a Raspberry Pi robot pet.
+- **Building:** LLM agents that call real tools (MCP servers, a voice layer for my agent setup) and the plan for a Raspberry Pi robot pet. On the side: a Kazakh retriever meant to beat the published KazQAD baselines.
 - **How I work:** I run Hermes Agent as my orchestrator and hand coding to Claude Code, and I keep the logs. If one of my READMEs has a number, a training run or an eval produced it.
 - **Learning:** linear algebra, probability and algorithms at CityU, and how transformers work under the hood.
 - **Olympiads:** International AI Olympiad (FAIO) bronze 2025 · StemCo Global Sciences gold 2025 · Iranian Geometry Olympiad bronze 2024.
@@ -51,18 +51,15 @@ the physical world. My route there has three steps:
 2. **Models**: understanding and improving the models themselves, research-engineer style.
 3. **Bodies**: multimodal models, vision and robotics, i.e. robot learning.
 
-The dream project is my own robot pet. Along the way I also want language models to work as well in
-Kazakh as they do in English, so my agents and robots can speak my language too.
+The dream project is my own robot pet.
 
 - [x] Get into CityU on a full scholarship
 - [x] Train a DQN agent from reward alone and publish the curves
-- [ ] Beat the KazQAD retrieval baseline (NDCG@10 0.389) with my own Kazakh retriever
-- [ ] Release the retriever and its eval set on Hugging Face
-- [ ] Land an ML/AI internship for summer 2027
-- [ ] Write up the retrieval results as a first paper or workshop submission
-- [ ] Turn my agent setup into an always-on coworker I can talk to (below)
 - [ ] Robot pet v0: a Raspberry Pi + camera that recognizes me and reacts (winter break 2026-27)
-- [ ] Join a CityU research lab or reading group
+- [ ] Turn my agent setup into an always-on coworker I can talk to (below)
+- [ ] Join a CityU research lab or reading group (agents first, then RL and embodied AI)
+- [ ] Land an ML/AI internship for summer 2027
+- [ ] Side project: beat the KazQAD retrieval baseline (NDCG@10 0.389) with my own Kazakh retriever, then release it and its eval set on Hugging Face
 
 ### Next build: a voice for my agents
 

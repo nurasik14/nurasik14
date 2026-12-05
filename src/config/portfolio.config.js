@@ -20,7 +20,7 @@ export const PROFILE = {
   location: 'Hong Kong',
   // The sidebar pill shows this with " · " in place of ", ".
   status: 'open to AI/ML internships, summer 2027',
-  focus: ['LLM agents', 'embodied AI', 'retrieval & evals'],
+  focus: ['LLM agents', 'embodied AI', 'RL & evals'],
   // Sidebar bio, short like a GitHub bio (the lede, trimmed).
   bio: 'Aspiring embodied AI engineer: LLM agents today, robots tomorrow. First-year CS student at City University of Hong Kong on a full scholarship. I build agents that call tools, hybrid retrieval, and the evals that measure them.',
   // The intro paragraph in the README.md panel, above the "now" list and fig. 1.
@@ -42,8 +42,9 @@ export const PROFILE = {
 export const NOW = [
   'Heading for embodied AI: agents first, then models, then vision and robotics',
   'Planning a Raspberry Pi robot pet; v0 is a camera that recognizes me and reacts',
-  'Building a Kazakh retriever to beat the KazQAD baseline',
   'Building a voice layer for my agent setup: Hermes as the brain, Claude Code as the hands, streaming STT/TTS as the voice, steerable mid-task',
+  'Looking to join a CityU research lab or reading group on agents, RL or embodied AI',
+  'Side project: a Kazakh retriever to beat the KazQAD baseline',
   'CS freshman at CityU (linear algebra, probability, algorithms)',
   'Practicing hands-on coding and debugging 2 hours a day',
 ];
