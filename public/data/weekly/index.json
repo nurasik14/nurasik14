@@ -1,15 +1,25 @@
 {
-  "generated": "2026-11-29T14:00:40+00:00",
+  "generated": "2026-12-06T14:00:37+00:00",
   "weeks": [
+    {
+      "week": "2026-W49",
+      "start": "2026-11-30",
+      "end": "2026-12-06",
+      "complete": false,
+      "file": "data/weekly/2026-W49.json",
+      "coding_seconds": 57995,
+      "commits": 42,
+      "top_track": null
+    },
     {
       "week": "2026-W48",
       "start": "2026-11-23",
       "end": "2026-11-29",
-      "complete": false,
+      "complete": true,
       "file": "data/weekly/2026-W48.json",
-      "coding_seconds": 75158,
-      "commits": 9,
-      "top_track": "Pasilyo by SunKissed Lola"
+      "coding_seconds": 77734,
+      "commits": 10,
+      "top_track": null
     },
     {
       "week": "2026-W47",

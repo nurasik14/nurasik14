@@ -1,0 +1,250 @@
+{
+  "week": "2026-W49",
+  "start": "2026-11-30",
+  "end": "2026-12-06",
+  "complete": false,
+  "generated": "2026-12-06T14:00:37+00:00",
+  "timezone": "Asia/Hong_Kong",
+  "wakatime": {
+    "total_seconds": 57995,
+    "daily_average_seconds": 8285,
+    "active_days": 7,
+    "categories": [
+      {
+        "name": "AI Coding",
+        "seconds": 57994,
+        "percent": 100.0
+      }
+    ],
+    "projects": [
+      {
+        "name": "Hermes Vault",
+        "seconds": 14795,
+        "percent": 25.5
+      },
+      {
+        "name": "nurasik12",
+        "seconds": 10726,
+        "percent": 18.5
+      },
+      {
+        "name": "Unknown Project",
+        "seconds": 7398,
+        "percent": 12.8
+      },
+      {
+        "name": "scratch",
+        "seconds": 3210,
+        "percent": 5.5
+      },
+      {
+        "name": "hermes-agent",
+        "seconds": 2949,
+        "percent": 5.1
+      },
+      {
+        "name": "Acne",
+        "seconds": 2441,
+        "percent": 4.2
+      },
+      {
+        "name": "tg",
+        "seconds": 2351,
+        "percent": 4.1
+      },
+      {
+        "name": "hackathon-scout",
+        "seconds": 2003,
+        "percent": 3.5
+      },
+      {
+        "name": "Today",
+        "seconds": 1660,
+        "percent": 2.9
+      },
+      {
+        "name": "scripts",
+        "seconds": 1322,
+        "percent": 2.3
+      },
+      {
+        "name": "c67d964b634d",
+        "seconds": 1144,
+        "percent": 2.0
+      },
+      {
+        "name": "hwscripts",
+        "seconds": 989,
+        "percent": 1.7
+      },
+      {
+        "name": "Other",
+        "seconds": 6841,
+        "percent": 11.8
+      }
+    ],
+    "languages": [
+      {
+        "name": "Python",
+        "seconds": 15358,
+        "percent": 26.5
+      },
+      {
+        "name": "Markdown",
+        "seconds": 13473,
+        "percent": 23.2
+      },
+      {
+        "name": "JSON",
+        "seconds": 2074,
+        "percent": 3.6
+      },
+      {
+        "name": "Text",
+        "seconds": 1854,
+        "percent": 3.2
+      },
+      {
+        "name": "Bash",
+        "seconds": 1134,
+        "percent": 2.0
+      },
+      {
+        "name": "Image (png)",
+        "seconds": 584,
+        "percent": 1.0
+      },
+      {
+        "name": "YAML",
+        "seconds": 251,
+        "percent": 0.4
+      },
+      {
+        "name": "JavaScript",
+        "seconds": 105,
+        "percent": 0.2
+      },
+      {
+        "name": "INI",
+        "seconds": 101,
+        "percent": 0.2
+      },
+      {
+        "name": "Other",
+        "seconds": 23047,
+        "percent": 39.7
+      }
+    ],
+    "editors": [
+      {
+        "name": "Hermes Agent",
+        "seconds": 55701,
+        "percent": 96.0
+      },
+      {
+        "name": "Hermes",
+        "seconds": 1548,
+        "percent": 2.7
+      },
+      {
+        "name": "Claude Code",
+        "seconds": 745,
+        "percent": 1.3
+      }
+    ],
+    "days": [
+      {
+        "date": "2026-11-30",
+        "seconds": 599,
+        "categories": {
+          "AI Coding": 599
+        }
+      },
+      {
+        "date": "2026-12-01",
+        "seconds": 2660,
+        "categories": {
+          "AI Coding": 2660
+        }
+      },
+      {
+        "date": "2026-12-02",
+        "seconds": 12803,
+        "categories": {
+          "AI Coding": 12803
+        }
+      },
+      {
+        "date": "2026-12-03",
+        "seconds": 5299,
+        "categories": {
+          "AI Coding": 5299
+        }
+      },
+      {
+        "date": "2026-12-04",
+        "seconds": 14778,
+        "categories": {
+          "AI Coding": 14778
+        }
+      },
+      {
+        "date": "2026-12-05",
+        "seconds": 9642,
+        "categories": {
+          "AI Coding": 9642
+        }
+      },
+      {
+        "date": "2026-12-06",
+        "seconds": 12214,
+        "categories": {
+          "AI Coding": 12214
+        }
+      }
+    ]
+  },
+  "git": {
+    "total": 42,
+    "repos": [
+      {
+        "name": "Hermes Vault",
+        "commits": 39,
+        "active_days": 5,
+        "latest": [
+          "Dental: root canal + filling, appointment to book",
+          "MA1508 A3 submitted; Kazakh RAG is CV boost not mission",
+          "Gym branch: hub, workout log, lift progress",
+          "nightly sync 2026-12-05",
+          "Acne progress log"
+        ]
+      },
+      {
+        "name": "nurasik14",
+        "commits": 3,
+        "active_days": 2,
+        "latest": [
+          "profile: Kazakh retriever as side project; goals ordered around embodied AI path",
+          "profile: embodied AI direction, robot pet roadmap, claimmap + mochi-pi, CV v2",
+          "news: 2026-11-27"
+        ]
+      }
+    ],
+    "per_day": {
+      "2026-12-02": 16,
+      "2026-12-03": 4,
+      "2026-12-04": 16,
+      "2026-12-05": 2,
+      "2026-12-06": 4
+    }
+  },
+  "lastfm": {
+    "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  "highlights": [
+    "16h 07m in the editor over 7 days; most on Hermes Vault (4h 07m).",
+    "AI Coding 100%.",
+    "Languages: Python, Markdown, JSON.",
+    "42 commits in 2 repos; busiest: Hermes Vault (39)."
+  ]
+}

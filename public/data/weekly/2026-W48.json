@@ -2,75 +2,75 @@
   "week": "2026-W48",
   "start": "2026-11-23",
   "end": "2026-11-29",
-  "complete": false,
-  "generated": "2026-11-29T14:00:40+00:00",
+  "complete": true,
+  "generated": "2026-12-06T14:00:44+00:00",
   "timezone": "Asia/Hong_Kong",
   "wakatime": {
-    "total_seconds": 75158,
-    "daily_average_seconds": 10737,
+    "total_seconds": 77734,
+    "daily_average_seconds": 11105,
     "active_days": 7,
     "categories": [
       {
         "name": "AI Coding",
-        "seconds": 68853,
-        "percent": 91.6
+        "seconds": 71430,
+        "percent": 91.9
       },
       {
         "name": "Coding",
         "seconds": 6305,
-        "percent": 8.4
+        "percent": 8.1
       }
     ],
     "projects": [
       {
         "name": "nvim",
         "seconds": 29026,
-        "percent": 38.6
+        "percent": 37.3
       },
       {
         "name": "overworld-hyprland",
         "seconds": 6735,
-        "percent": 9.0
+        "percent": 8.7
+      },
+      {
+        "name": "nurasik12",
+        "seconds": 6592,
+        "percent": 8.5
       },
       {
         "name": "Today",
         "seconds": 5269,
-        "percent": 7.0
+        "percent": 6.8
       },
       {
-        "name": "nurasik12",
-        "seconds": 5255,
-        "percent": 7.0
+        "name": "Acne",
+        "seconds": 4012,
+        "percent": 5.2
       },
       {
         "name": "Unknown Project",
-        "seconds": 4147,
-        "percent": 5.5
+        "seconds": 3955,
+        "percent": 5.1
       },
       {
         "name": "apothecary-hyprland",
         "seconds": 3818,
-        "percent": 5.1
+        "percent": 4.9
       },
       {
         "name": "hackathon-scout",
         "seconds": 3707,
-        "percent": 4.9
+        "percent": 4.8
       },
       {
         "name": "scratch",
         "seconds": 3052,
-        "percent": 4.1
-      },
-      {
-        "name": "Acne",
-        "seconds": 2399,
-        "percent": 3.2
+        "percent": 3.9
       },
       {
         "name": "scripts",
-        "seconds": 2327,
-        "percent": 3.1
+        "seconds": 2145,
+        "percent": 2.8
       },
       {
         "name": "r",
@@ -85,34 +85,34 @@
       {
         "name": "Other",
         "seconds": 7213,
-        "percent": 9.6
+        "percent": 9.3
       }
     ],
     "languages": [
       {
         "name": "Markdown",
         "seconds": 22208,
-        "percent": 29.5
+        "percent": 28.6
       },
       {
         "name": "Lua",
         "seconds": 16133,
-        "percent": 21.5
+        "percent": 20.8
+      },
+      {
+        "name": "Bash",
+        "seconds": 6607,
+        "percent": 8.5
       },
       {
         "name": "Python",
         "seconds": 4756,
-        "percent": 6.3
-      },
-      {
-        "name": "Bash",
-        "seconds": 3967,
-        "percent": 5.3
+        "percent": 6.1
       },
       {
         "name": "QML",
         "seconds": 3583,
-        "percent": 4.8
+        "percent": 4.6
       },
       {
         "name": "JSON",
@@ -131,50 +131,50 @@
       },
       {
         "name": "Other",
-        "seconds": 23721,
-        "percent": 31.6
+        "seconds": 23658,
+        "percent": 30.4
       }
     ],
     "editors": [
       {
         "name": "Hermes Agent",
-        "seconds": 35374,
-        "percent": 47.1
+        "seconds": 37519,
+        "percent": 48.3
       },
       {
         "name": "Claude Code",
-        "seconds": 29890,
-        "percent": 39.8
+        "seconds": 29945,
+        "percent": 38.5
       },
       {
         "name": "Neovim",
         "seconds": 8641,
-        "percent": 11.5
+        "percent": 11.1
       },
       {
         "name": "Hermes",
-        "seconds": 856,
-        "percent": 1.1
+        "seconds": 1220,
+        "percent": 1.6
       },
       {
         "name": "Antigravity CLI",
-        "seconds": 398,
+        "seconds": 410,
         "percent": 0.5
       }
     ],
     "days": [
       {
         "date": "2026-11-23",
-        "seconds": 1000,
+        "seconds": 1644,
         "categories": {
-          "AI Coding": 1000
+          "AI Coding": 1644
         }
       },
       {
         "date": "2026-11-24",
-        "seconds": 3205,
+        "seconds": 5137,
         "categories": {
-          "AI Coding": 3205
+          "AI Coding": 5137
         }
       },
       {
@@ -217,7 +217,7 @@
     ]
   },
   "git": {
-    "total": 9,
+    "total": 10,
     "repos": [
       {
         "name": "overworld-hyprland",
@@ -242,9 +242,10 @@
       },
       {
         "name": "nurasik14",
-        "commits": 2,
-        "active_days": 2,
+        "commits": 3,
+        "active_days": 3,
         "latest": [
+          "weekly digest 2026-W48",
           "portfolio: update from CV v2; finalise past weeks in the weekly digest",
           "news: 2026-11-06 2026-11-13 2026-11-20"
         ]
@@ -253,50 +254,17 @@
     "per_day": {
       "2026-11-25": 7,
       "2026-11-27": 1,
-      "2026-11-28": 1
+      "2026-11-28": 1,
+      "2026-11-29": 1
     }
   },
   "lastfm": {
-    "user": "Nurasik",
-    "scrobbles": 249,
-    "tracks": [
-      {
-        "name": "Pasilyo",
-        "artist": "SunKissed Lola",
-        "plays": 6,
-        "url": "https://www.last.fm/music/SunKissed+Lola/_/Pasilyo"
-      },
-      {
-        "name": "double take",
-        "artist": "dhruv",
-        "plays": 5,
-        "url": "https://www.last.fm/music/dhruv/_/double+take"
-      },
-      {
-        "name": "Pop Culture",
-        "artist": "Madeon",
-        "plays": 4,
-        "url": "https://www.last.fm/music/Madeon/_/Pop+Culture"
-      },
-      {
-        "name": "Tiny Little Adiantum",
-        "artist": "ShibayanRecords",
-        "plays": 4,
-        "url": "https://www.last.fm/music/ShibayanRecords/_/Tiny+Little+Adiantum"
-      },
-      {
-        "name": "P.S. I LOVE YOU",
-        "artist": "Paul Partohap",
-        "plays": 3,
-        "url": "https://www.last.fm/music/Paul+Partohap/_/P.S.+I+LOVE+YOU"
-      }
-    ]
+    "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   "highlights": [
-    "20h 53m in the editor over 7 days; most on nvim (8h 04m).",
+    "21h 36m in the editor over 7 days; most on nvim (8h 04m).",
     "AI Coding 92% / Coding 8%.",
-    "Languages: Markdown, Lua, Python.",
-    "9 commits in 3 repos; busiest: overworld-hyprland (4).",
-    "On repeat: Pasilyo by SunKissed Lola (6 plays of 249 scrobbles)."
+    "Languages: Markdown, Lua, Bash.",
+    "10 commits in 3 repos; busiest: overworld-hyprland (4)."
   ]
 }
