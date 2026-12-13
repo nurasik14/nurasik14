@@ -1,196 +1,226 @@
 {
   "source": "wakatime",
-  "generated": "2026-12-06T14:00:51+00:00",
+  "generated": "2026-12-13T14:00:35+00:00",
   "timezone": "Asia/Hong_Kong",
   "range": {
-    "start": "2026-11-29",
-    "end": "2026-12-05",
+    "start": "2026-12-06",
+    "end": "2026-12-12",
     "days": 7
   },
-  "total_seconds": 46500,
-  "daily_average_seconds": 6643,
+  "total_seconds": 85629,
+  "daily_average_seconds": 12233,
   "active_days": 7,
   "categories": [
     {
       "name": "AI Coding",
-      "seconds": 46499,
+      "seconds": 85628,
       "percent": 100.0
     }
   ],
   "projects": [
     {
       "name": "Hermes Vault",
-      "seconds": 12709,
-      "percent": 27.3
+      "seconds": 35348,
+      "percent": 41.3
     },
     {
       "name": "nurasik12",
-      "seconds": 8759,
-      "percent": 18.8
+      "seconds": 7836,
+      "percent": 9.2
     },
     {
       "name": "Unknown Project",
-      "seconds": 4757,
-      "percent": 10.2
+      "seconds": 5920,
+      "percent": 6.9
+    },
+    {
+      "name": "overworld-hyprland",
+      "seconds": 4305,
+      "percent": 5.0
+    },
+    {
+      "name": "hermes-agent",
+      "seconds": 3744,
+      "percent": 4.4
+    },
+    {
+      "name": "Downloads",
+      "seconds": 3444,
+      "percent": 4.0
+    },
+    {
+      "name": "hermes",
+      "seconds": 3285,
+      "percent": 3.8
     },
     {
       "name": "scratch",
-      "seconds": 2727,
-      "percent": 5.9
+      "seconds": 2816,
+      "percent": 3.3
     },
     {
-      "name": "Acne",
-      "seconds": 2441,
-      "percent": 5.2
+      "name": "quest-journal",
+      "seconds": 2334,
+      "percent": 2.7
     },
     {
-      "name": "tg",
-      "seconds": 2351,
-      "percent": 5.1
-    },
-    {
-      "name": "hackathon-scout",
-      "seconds": 2003,
-      "percent": 4.3
-    },
-    {
-      "name": "Today",
-      "seconds": 1660,
-      "percent": 3.6
-    },
-    {
-      "name": "c67d964b634d",
-      "seconds": 1144,
-      "percent": 2.5
-    },
-    {
-      "name": "hwscripts",
-      "seconds": 989,
-      "percent": 2.1
+      "name": "dl",
+      "seconds": 1942,
+      "percent": 2.3
     },
     {
       "name": "scripts",
-      "seconds": 971,
-      "percent": 2.1
+      "seconds": 1301,
+      "percent": 1.5
     },
     {
-      "name": "cdp",
-      "seconds": 861,
-      "percent": 1.9
+      "name": "frame",
+      "seconds": 1125,
+      "percent": 1.3
     },
     {
       "name": "Other",
-      "seconds": 4956,
-      "percent": 10.7
+      "seconds": 12167,
+      "percent": 14.2
     }
   ],
   "languages": [
     {
-      "name": "Python",
-      "seconds": 13777,
-      "percent": 29.6
-    },
-    {
       "name": "Markdown",
-      "seconds": 8037,
-      "percent": 17.3
+      "seconds": 34210,
+      "percent": 40.0
     },
     {
-      "name": "JSON",
-      "seconds": 2074,
-      "percent": 4.5
+      "name": "Python",
+      "seconds": 9289,
+      "percent": 10.8
+    },
+    {
+      "name": "QML",
+      "seconds": 3553,
+      "percent": 4.1
     },
     {
       "name": "Text",
-      "seconds": 1854,
-      "percent": 4.0
+      "seconds": 2394,
+      "percent": 2.8
+    },
+    {
+      "name": "JSON",
+      "seconds": 1372,
+      "percent": 1.6
     },
     {
       "name": "Bash",
-      "seconds": 1134,
-      "percent": 2.4
+      "seconds": 1049,
+      "percent": 1.2
+    },
+    {
+      "name": "Image (png)",
+      "seconds": 1001,
+      "percent": 1.2
+    },
+    {
+      "name": "HTML",
+      "seconds": 890,
+      "percent": 1.0
+    },
+    {
+      "name": "YAML",
+      "seconds": 736,
+      "percent": 0.9
+    },
+    {
+      "name": "TypeScript",
+      "seconds": 475,
+      "percent": 0.6
+    },
+    {
+      "name": "Desktop file",
+      "seconds": 336,
+      "percent": 0.4
     },
     {
       "name": "JavaScript",
-      "seconds": 105,
-      "percent": 0.2
-    },
-    {
-      "name": "INI",
-      "seconds": 101,
-      "percent": 0.2
+      "seconds": 261,
+      "percent": 0.3
     },
     {
       "name": "Other",
-      "seconds": 19394,
-      "percent": 41.7
+      "seconds": 30028,
+      "percent": 35.1
     }
   ],
   "editors": [
     {
       "name": "Hermes Agent",
-      "seconds": 44380,
-      "percent": 95.4
-    },
-    {
-      "name": "Hermes",
-      "seconds": 1375,
-      "percent": 3.0
+      "seconds": 83047,
+      "percent": 97.0
     },
     {
       "name": "Claude Code",
-      "seconds": 745,
+      "seconds": 1358,
       "percent": 1.6
+    },
+    {
+      "name": "Hermes",
+      "seconds": 911,
+      "percent": 1.1
+    },
+    {
+      "name": "Antigravity CLI",
+      "seconds": 313,
+      "percent": 0.4
     }
   ],
   "days": [
     {
-      "date": "2026-11-29",
-      "seconds": 719,
+      "date": "2026-12-06",
+      "seconds": 17214,
       "categories": {
-        "AI Coding": 719
+        "AI Coding": 17214
       }
     },
     {
-      "date": "2026-11-30",
-      "seconds": 599,
+      "date": "2026-12-07",
+      "seconds": 7925,
       "categories": {
-        "AI Coding": 599
+        "AI Coding": 7925
       }
     },
     {
-      "date": "2026-12-01",
-      "seconds": 2660,
+      "date": "2026-12-08",
+      "seconds": 3763,
       "categories": {
-        "AI Coding": 2660
+        "AI Coding": 3763
       }
     },
     {
-      "date": "2026-12-02",
-      "seconds": 12803,
+      "date": "2026-12-09",
+      "seconds": 10709,
       "categories": {
-        "AI Coding": 12803
+        "AI Coding": 10709
       }
     },
     {
-      "date": "2026-12-03",
-      "seconds": 5299,
+      "date": "2026-12-10",
+      "seconds": 13205,
       "categories": {
-        "AI Coding": 5299
+        "AI Coding": 13205
       }
     },
     {
-      "date": "2026-12-04",
-      "seconds": 14778,
+      "date": "2026-12-11",
+      "seconds": 15818,
       "categories": {
-        "AI Coding": 14778
+        "AI Coding": 15818
       }
     },
     {
-      "date": "2026-12-05",
-      "seconds": 9642,
+      "date": "2026-12-12",
+      "seconds": 16995,
       "categories": {
-        "AI Coding": 9642
+        "AI Coding": 16995
       }
     }
   ]

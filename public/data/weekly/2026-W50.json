@@ -1,0 +1,279 @@
+{
+  "week": "2026-W50",
+  "start": "2026-12-07",
+  "end": "2026-12-13",
+  "complete": false,
+  "generated": "2026-12-13T14:00:22+00:00",
+  "timezone": "Asia/Hong_Kong",
+  "wakatime": {
+    "total_seconds": 72903,
+    "daily_average_seconds": 10415,
+    "active_days": 7,
+    "categories": [
+      {
+        "name": "AI Coding",
+        "seconds": 72903,
+        "percent": 100.0
+      }
+    ],
+    "projects": [
+      {
+        "name": "Hermes Vault",
+        "seconds": 34660,
+        "percent": 47.5
+      },
+      {
+        "name": "overworld-hyprland",
+        "seconds": 6346,
+        "percent": 8.7
+      },
+      {
+        "name": "nurasik12",
+        "seconds": 4839,
+        "percent": 6.6
+      },
+      {
+        "name": "Unknown Project",
+        "seconds": 3357,
+        "percent": 4.6
+      },
+      {
+        "name": "hermes",
+        "seconds": 3106,
+        "percent": 4.3
+      },
+      {
+        "name": "Downloads",
+        "seconds": 2851,
+        "percent": 3.9
+      },
+      {
+        "name": "quest-journal",
+        "seconds": 2334,
+        "percent": 3.2
+      },
+      {
+        "name": "scratch",
+        "seconds": 2289,
+        "percent": 3.1
+      },
+      {
+        "name": "pages",
+        "seconds": 1032,
+        "percent": 1.4
+      },
+      {
+        "name": "Acne",
+        "seconds": 1009,
+        "percent": 1.4
+      },
+      {
+        "name": "scripts",
+        "seconds": 950,
+        "percent": 1.3
+      },
+      {
+        "name": "xl",
+        "seconds": 852,
+        "percent": 1.2
+      },
+      {
+        "name": "Other",
+        "seconds": 9233,
+        "percent": 12.7
+      }
+    ],
+    "languages": [
+      {
+        "name": "Markdown",
+        "seconds": 29614,
+        "percent": 40.6
+      },
+      {
+        "name": "Python",
+        "seconds": 4720,
+        "percent": 6.5
+      },
+      {
+        "name": "QML",
+        "seconds": 4558,
+        "percent": 6.3
+      },
+      {
+        "name": "Text",
+        "seconds": 2394,
+        "percent": 3.3
+      },
+      {
+        "name": "Bash",
+        "seconds": 1583,
+        "percent": 2.2
+      },
+      {
+        "name": "JSON",
+        "seconds": 1372,
+        "percent": 1.9
+      },
+      {
+        "name": "HTML",
+        "seconds": 890,
+        "percent": 1.2
+      },
+      {
+        "name": "YAML",
+        "seconds": 495,
+        "percent": 0.7
+      },
+      {
+        "name": "TypeScript",
+        "seconds": 475,
+        "percent": 0.7
+      },
+      {
+        "name": "Image (png)",
+        "seconds": 417,
+        "percent": 0.6
+      },
+      {
+        "name": "Desktop file",
+        "seconds": 336,
+        "percent": 0.5
+      },
+      {
+        "name": "JavaScript",
+        "seconds": 261,
+        "percent": 0.4
+      },
+      {
+        "name": "Other",
+        "seconds": 25752,
+        "percent": 35.3
+      }
+    ],
+    "editors": [
+      {
+        "name": "Hermes Agent",
+        "seconds": 70436,
+        "percent": 96.6
+      },
+      {
+        "name": "Claude Code",
+        "seconds": 1358,
+        "percent": 1.9
+      },
+      {
+        "name": "Hermes",
+        "seconds": 796,
+        "percent": 1.1
+      },
+      {
+        "name": "Antigravity CLI",
+        "seconds": 313,
+        "percent": 0.4
+      }
+    ],
+    "days": [
+      {
+        "date": "2026-12-07",
+        "seconds": 7925,
+        "categories": {
+          "AI Coding": 7925
+        }
+      },
+      {
+        "date": "2026-12-08",
+        "seconds": 3763,
+        "categories": {
+          "AI Coding": 3763
+        }
+      },
+      {
+        "date": "2026-12-09",
+        "seconds": 10709,
+        "categories": {
+          "AI Coding": 10709
+        }
+      },
+      {
+        "date": "2026-12-10",
+        "seconds": 13205,
+        "categories": {
+          "AI Coding": 13205
+        }
+      },
+      {
+        "date": "2026-12-11",
+        "seconds": 15818,
+        "categories": {
+          "AI Coding": 15818
+        }
+      },
+      {
+        "date": "2026-12-12",
+        "seconds": 16995,
+        "categories": {
+          "AI Coding": 16995
+        }
+      },
+      {
+        "date": "2026-12-13",
+        "seconds": 4488,
+        "categories": {
+          "AI Coding": 4488
+        }
+      }
+    ]
+  },
+  "git": {
+    "total": 58,
+    "repos": [
+      {
+        "name": "Hermes Vault",
+        "commits": 55,
+        "active_days": 7,
+        "latest": [
+          "Music mood: Hermes Queue snapshot and Low Cortisol Romance playlist",
+          "Log 12-12 part-time work hours",
+          "nightly sync 2026-12-12",
+          "Oracle: card holder list, corrected free tier limits",
+          "Intact interview invite"
+        ]
+      },
+      {
+        "name": "overworld-hyprland",
+        "commits": 2,
+        "active_days": 1,
+        "latest": [
+          "README: what needs outside services; brightness finds the repo wherever it is cloned",
+          "Goals card, weekly and daily quests, earned XP and drinkable potions"
+        ]
+      },
+      {
+        "name": "quest-journal",
+        "commits": 1,
+        "active_days": 1,
+        "latest": [
+          "M7: grounded morning quests from the vault, split into To-dos and For fun"
+        ]
+      }
+    ],
+    "per_day": {
+      "2026-12-07": 11,
+      "2026-12-08": 4,
+      "2026-12-09": 11,
+      "2026-12-10": 14,
+      "2026-12-11": 7,
+      "2026-12-12": 7,
+      "2026-12-13": 4
+    }
+  },
+  "lastfm": {
+    "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  "highlights": [
+    "20h 15m in the editor over 7 days; most on Hermes Vault (9h 38m).",
+    "AI Coding 100%.",
+    "Languages: Markdown, Python, QML.",
+    "58 commits in 3 repos; busiest: Hermes Vault (55)."
+  ]
+}
