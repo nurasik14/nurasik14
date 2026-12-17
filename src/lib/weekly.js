@@ -62,8 +62,7 @@ const isIndexRow = (w) =>
   isStr(w.file) &&
   DIGEST_FILE.test(w.file) &&
   isNumOrNull(w.coding_seconds) &&
-  isNumOrNull(w.commits) &&
-  (w.top_track === null || isStr(w.top_track));
+  isNumOrNull(w.commits);
 
 /** public/data/weekly/index.json */
 export function isDigestIndex(d) {
@@ -76,12 +75,6 @@ const isGit = (g) =>
   Array.isArray(g.repos) &&
   g.repos.every((r) => isObj(r) && isStr(r.name) && isNum(r.commits) && Array.isArray(r.latest) && r.latest.every(isStr));
 
-const isLastfm = (m) =>
-  isObj(m) &&
-  isNum(m.scrobbles) &&
-  Array.isArray(m.tracks) &&
-  m.tracks.every((t) => isObj(t) && isStr(t.name) && isStr(t.artist) && isNum(t.plays) && (t.url == null || isStr(t.url)));
-
 /** public/data/weekly/<week>.json. Each source is either valid or { error }. */
 export function isDigest(d) {
   return Boolean(
@@ -93,8 +86,7 @@ export function isDigest(d) {
       Array.isArray(d.highlights) &&
       d.highlights.every(isStr) &&
       (isSourceError(d.wakatime) || isWakaStats(d.wakatime)) &&
-      (isSourceError(d.git) || isGit(d.git)) &&
-      (isSourceError(d.lastfm) || isLastfm(d.lastfm)),
+      (isSourceError(d.git) || isGit(d.git)),
   );
 }
 

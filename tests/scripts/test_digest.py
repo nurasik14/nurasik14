@@ -117,7 +117,7 @@ class Git(unittest.TestCase):
 
 class Highlights(unittest.TestCase):
     def test_errors_are_skipped_not_guessed(self):
-        d = {"wakatime": {"error": "no token"}, "git": {"total": 0, "repos": []}, "lastfm": {"error": "x"}}
+        d = {"wakatime": {"error": "no token"}, "git": {"total": 0, "repos": []}}
         self.assertEqual(wd.highlights(d), ["No commits this week."])
 
 

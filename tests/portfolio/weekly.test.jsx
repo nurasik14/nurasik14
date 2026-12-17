@@ -84,7 +84,6 @@ const allErrors = {
   highlights: [],
   wakatime: { error: 'WAKATIME_OAUTH_TOKEN not set' },
   git: { error: 'OSError: no repos' },
-  lastfm: { error: 'RuntimeError: LASTFM_API_KEY / LASTFM_USERNAME not set' },
 };
 const { range: _r, source: _s, generated: _g, timezone: _t, ...emptyStats } = emptyWaka;
 const emptyWeek = {
@@ -92,7 +91,6 @@ const emptyWeek = {
   highlights: ['No editor time logged this week.', 'No commits this week.'],
   wakatime: emptyStats,
   git: { total: 0, repos: [], per_day: {} },
-  lastfm: { user: 'x', scrobbles: 0, tracks: [] },
 };
 const multiWeek = { ...clone(digests[0]), wakatime: { ...emptyStats, ...multiWaka, range: undefined } };
 
@@ -137,8 +135,7 @@ describe('validators', () => {
     expect(isDigest({ ...d, highlights: 'x' })).toBe(false);
     expect(isDigest({ ...d, wakatime: {} })).toBe(false);
     expect(isDigest({ ...d, git: { total: 3 } })).toBe(false);
-    expect(isDigest({ ...d, lastfm: { scrobbles: 1, tracks: [{ name: 'a' }] } })).toBe(false);
-    expect(isDigest({ ...d, lastfm: undefined })).toBe(false);
+    expect(isDigest({ ...d, git: undefined })).toBe(false);
   });
 });
 
@@ -248,7 +245,7 @@ describe('last 7 days', () => {
 });
 
 describe('digest', () => {
-  test('the real week: highlights, editor, git with disclosures, Last.fm links', () => {
+  test('the real week: highlights, editor, git with disclosures', () => {
     const d = digests[0];
     const html = decode(renderToStaticMarkup(<DigestView digest={d} />));
     for (const h of d.highlights) expect(html).toContain(h);
@@ -257,27 +254,20 @@ describe('digest', () => {
     expect(html.match(/<details/g)).toHaveLength(Math.min(8, d.git.repos.length));
     expect(html).toContain('and 3 more repos, 3 commits');
     expect(html).toContain('Feature: Stray Thoughts Widget');
-    for (const t of d.lastfm.tracks) {
-      expect(html).toContain(t.name);
-      expect(html).toContain(`href="${t.url}" target="_blank" rel="noreferrer"`);
-    }
-    expect(html).toContain('500');
   });
-  test('all three sources erroring: one honest empty state each, no numbers', () => {
+  test('both sources erroring: one honest empty state each, no numbers', () => {
     const html = decode(renderToStaticMarkup(<DigestView digest={allErrors} />));
     expect(html).toContain('WakaTime: no data for this week');
     expect(html).toContain('git: no data for this week');
-    expect(html).toContain('Last.fm: no data for this week');
     expect(html).toContain('WAKATIME_OAUTH_TOKEN not set');
     expect(html).toContain('Nothing recorded this week.');
     expect(html).toContain('in progress');
-    expect(html).not.toMatch(/\dh \d\dm|scrobbles|commits in/);
+    expect(html).not.toMatch(/\dh \d\dm|commits in/);
   });
   test('an empty week', () => {
     const html = renderToStaticMarkup(<DigestView digest={emptyWeek} />);
     expect(html).toContain('no editor time logged this week');
     expect(html).toContain('no commits this week');
-    expect(html).toContain('no scrobbles this week');
   });
   test('a multi-category week shows its split', () => {
     const html = renderToStaticMarkup(<DigestView digest={multiWeek} />);
@@ -312,7 +302,7 @@ describe('section', () => {
     expect(html).toMatch(/text-signal">02<\/span> weekly/);
     expect(html).toContain(`latest digest ${index.weeks[0].week}`);
     expect(html).toContain(SOURCE_NOTE);
-    expect(SOURCE_NOTE).toBe('WakaTime API (refreshed daily 04:00 HKT) · local git logs · Last.fm scrobbles (weekly digest, Sundays)');
+    expect(SOURCE_NOTE).toBe('WakaTime API (refreshed daily 04:00 HKT) · local git logs (weekly digest, Sundays)');
     expect(html.match(/btn-primary/g)).toBeNull(); // no amber action here
   });
   test('the container starts in loading states, with no numbers', () => {

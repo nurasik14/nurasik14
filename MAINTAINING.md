@@ -117,7 +117,7 @@ validators and helpers in `src/lib/weekly.js`). None of them is edited by hand:
 - `public/data/weekly/index.json` and `public/data/weekly/<week>.json`: the
   weekly digests (`scripts/weekly_digest.py`, run by a Hermes cron job every
   Sunday night). Drive `### digest`: the week buttons (newest first), the
-  highlights, editor time, commits per repo and Last.fm top tracks.
+  highlights, editor time and commits per repo.
 
 A missing or malformed file shows an error for that block only. A source the
 digest could not read (`{"error": "..."}`) shows "<source>: no data for this
@@ -137,9 +137,8 @@ How the data gets there:
   separate clone (`~/.local/share/weekly-digest/nurasik14`), commits
   `public/data/weekly/` + `wakatime.json` as `weekly digest <week>` and
   pushes; the push triggers the Pages deploy. Tokens come from
-  `~/.hermes/.env` (`WAKATIME_OAUTH_TOKEN`) and `~/Projects/weekly-favs/.env`
-  (`LASTFM_API_KEY`, `LASTFM_USERNAME`). Commits are counted from the local git
-  repos under `$HOME`, without app-data repos (`quest-data`).
+  `~/.hermes/.env` (`WAKATIME_OAUTH_TOKEN`). Commits are counted from the local
+  git repos under `$HOME`, without app-data repos (`quest-data`).
 
 By hand:
 

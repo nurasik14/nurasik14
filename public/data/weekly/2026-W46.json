@@ -321,9 +321,6 @@
       "2026-11-15": 1
     }
   },
-  "lastfm": {
-    "error": "RuntimeError: LASTFM_API_KEY / LASTFM_USERNAME not set"
-  },
   "highlights": [
     "32h 11m in the editor over 7 days; most on overworld-hyprland (4h 09m).",
     "AI Coding 100%.",

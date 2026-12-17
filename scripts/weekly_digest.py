@@ -5,15 +5,13 @@
     python3 scripts/weekly_digest.py --week 2026-W45 # a past ISO week
     python3 scripts/weekly_digest.py --dry-run       # print, write nothing
 
-One digest per ISO week, from three real sources:
+One digest per ISO week, from two real sources:
 
     WakaTime  hours per project, language and category (coding, debugging,
               learning, ...), via scripts/wakatime_stats.py. Needs
               WAKATIME_OAUTH_TOKEN (https://wakatime.com/oauth).
     git       commits authored by me in the local repos under $HOME, minus
               app-data repos (DIGEST_ROOTS, DIGEST_AUTHORS, DIGEST_EXCLUDE).
-    Last.fm   the week's most played tracks, counted from scrobbles
-              (LASTFM_API_KEY, LASTFM_USERNAME).
 
 Writes public/data/weekly/<YYYY-Www>.json, updates public/data/weekly/index.json
 and refreshes public/data/wakatime.json (last 7 complete days). A source that
@@ -33,9 +31,6 @@ import os
 import re
 import subprocess
 import sys
-import urllib.error
-import urllib.parse
-import urllib.request
 from collections import Counter
 from datetime import date, datetime, time, timedelta, timezone
 from pathlib import Path
@@ -148,44 +143,6 @@ def git_commits(start: datetime, end: datetime, roots: list[Path], authors: list
     return {"total": len(seen), "repos": rows, "per_day": dict(sorted(per_day.items()))}
 
 
-# ---- Last.fm --------------------------------------------------------------
-
-def lastfm_top_tracks(start: datetime, end: datetime, n: int = 5) -> dict:
-    key, user = os.environ.get("LASTFM_API_KEY"), os.environ.get("LASTFM_USERNAME")
-    if not key or not user:
-        raise RuntimeError("LASTFM_API_KEY / LASTFM_USERNAME not set")
-    plays: Counter = Counter()
-    meta: dict[tuple[str, str], str] = {}
-    page, pages = 1, 1
-    while page <= pages and page <= 20:
-        q = urllib.parse.urlencode({
-            "method": "user.getrecenttracks", "user": user, "api_key": key, "format": "json",
-            "limit": 200, "page": page, "from": int(start.timestamp()), "to": int(end.timestamp()),
-        })
-        req = urllib.request.Request(f"https://ws.audioscrobbler.com/2.0/?{q}", headers={"User-Agent": "nurasik14-portfolio"})
-        with urllib.request.urlopen(req, timeout=30) as r:
-            d = json.load(r)
-        if "error" in d:
-            raise RuntimeError(f"Last.fm error {d['error']}: {d.get('message')}")
-        rt = d.get("recenttracks", {})
-        pages = int(rt.get("@attr", {}).get("totalPages") or 1)
-        tracks = rt.get("track") or []
-        if isinstance(tracks, dict):
-            tracks = [tracks]
-        for t in tracks:
-            if (t.get("@attr") or {}).get("nowplaying"):
-                continue  # not scrobbled yet
-            k = (t.get("name", ""), (t.get("artist") or {}).get("#text", ""))
-            plays[k] += 1
-            meta.setdefault(k, t.get("url", ""))
-        page += 1
-    top = [
-        {"name": name, "artist": artist, "plays": c, "url": meta[(name, artist)]}
-        for (name, artist), c in sorted(plays.items(), key=lambda kv: (-kv[1], kv[0]))[:n]
-    ]
-    return {"user": user, "scrobbles": sum(plays.values()), "tracks": top}
-
-
 # ---- digest ---------------------------------------------------------------
 
 def _try(fn, *a):
@@ -218,10 +175,6 @@ def highlights(d: dict) -> list[str]:
             out.append(f"{g['total']} commits in {len(g['repos'])} repos; busiest: {r['name']} ({r['commits']}).")
         else:
             out.append("No commits this week.")
-    m = d["lastfm"]
-    if "error" not in m and m["tracks"]:
-        t = m["tracks"][0]
-        out.append(f"On repeat: {t['name']} by {t['artist']} ({t['plays']} plays of {m['scrobbles']} scrobbles).")
     return out
 
 
@@ -242,7 +195,6 @@ def build(spec: str | None, roots: list[Path], authors: list[str], exclude: list
         "timezone": waka.TZ_NAME,
         "wakatime": wk,
         "git": _try(git_commits, start, end, roots, authors, exclude),
-        "lastfm": _try(lastfm_top_tracks, start, end),
     }
     if "error" not in wk:
         for k in ("source", "generated", "timezone", "range"):
@@ -252,14 +204,12 @@ def build(spec: str | None, roots: list[Path], authors: list[str], exclude: list
 
 
 def index_row(d: dict) -> dict:
-    w, g, m = d["wakatime"], d["git"], d["lastfm"]
-    top = m["tracks"][0] if "error" not in m and m["tracks"] else None
+    w, g = d["wakatime"], d["git"]
     return {
         "week": d["week"], "start": d["start"], "end": d["end"], "complete": d["complete"],
         "file": f"data/weekly/{d['week']}.json",
         "coding_seconds": None if "error" in w else w["total_seconds"],
         "commits": None if "error" in g else g["total"],
-        "top_track": f"{top['name']} by {top['artist']}" if top else None,
     }
 
 
@@ -294,20 +244,17 @@ def write(d: dict, out_dir: Path) -> list[Path]:
 def text(d: dict) -> str:
     lines = [f"Weekly digest {d['week']} ({d['start']} to {d['end']})", ""]
     lines += [f"- {h}" for h in d["highlights"]] or ["- nothing recorded"]
-    for src in ("wakatime", "git", "lastfm"):
+    for src in ("wakatime", "git"):
         if "error" in d[src]:
             lines.append(f"! {src}: {d[src]['error']}")
     w = d["wakatime"]
     if "error" not in w and w["projects"]:
         lines += ["", "Projects: " + ", ".join(f"{p['name']} {waka.hm(p['seconds'])}" for p in w["projects"][:6])]
-    m = d["lastfm"]
-    if "error" not in m and m["tracks"]:
-        lines += ["", "Top tracks:"] + [f"  {i}. {t['name']} - {t['artist']} ({t['plays']})" for i, t in enumerate(m["tracks"], 1)]
     return "\n".join(lines)
 
 
 def main() -> int:
-    ap = argparse.ArgumentParser(description="Build the weekly digest (WakaTime, git, Last.fm).")
+    ap = argparse.ArgumentParser(description="Build the weekly digest (WakaTime, git).")
     ap.add_argument("--week", help="ISO week like 2026-W45 (default: the current week)")
     ap.add_argument("--out", default=str(REPO / "public/data/weekly"), help="digest directory")
     ap.add_argument("--wakatime-json", default=str(REPO / "public/data/wakatime.json"),

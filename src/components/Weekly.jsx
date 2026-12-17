@@ -1,6 +1,6 @@
 /* ## 02 weekly: what the week looked like, from real logs only.
  *   ### last 7 days  public/data/wakatime.json (WakaTime, refreshed daily)
- *   ### digest       public/data/weekly/ (WakaTime + local git + Last.fm, Sundays)
+ *   ### digest       public/data/weekly/ (WakaTime + local git, Sundays)
  * The presentational parts take data as props (server-rendered in tests); the
  * default export is the container that fetches. Any file or source that is
  * missing gets an honest empty state, never stand-in numbers. Category colours
@@ -29,8 +29,7 @@ import Section from './Section';
 
 const SLOT_FILL = ['fill-info', 'fill-ok', 'fill-fg-dim', 'fill-line-strong'];
 const SLOT_BG = ['bg-info', 'bg-ok', 'bg-fg-dim', 'bg-line-strong'];
-const SAFE_URL = /^https:\/\//;
-export const SOURCE_NOTE = 'WakaTime API (refreshed daily 04:00 HKT) · local git logs · Last.fm scrobbles (weekly digest, Sundays)';
+export const SOURCE_NOTE = 'WakaTime API (refreshed daily 04:00 HKT) · local git logs (weekly digest, Sundays)';
 
 /* ---- shared bits ---------------------------------------------------------- */
 
@@ -439,37 +438,6 @@ function GitCard({ g }) {
   );
 }
 
-function MusicCard({ m }) {
-  if (isSourceError(m)) return <SourceError name="Last.fm" error={m.error} />;
-  if (!m.tracks.length) return <Empty title="no scrobbles this week" />;
-  return (
-    <>
-      <Headline value={m.scrobbles.toLocaleString('en-US')}>{m.scrobbles === 1 ? 'scrobble' : 'scrobbles'}</Headline>
-      <ol className="grid gap-2 text-[14px] leading-snug">
-        {m.tracks.map((t, i) => (
-          <li key={`${t.name}-${t.artist}`} className="flex min-w-0 items-baseline gap-3">
-            <span aria-hidden className="w-[2ch] shrink-0 font-mono text-[12px] text-fg-faint">
-              {i + 1}
-            </span>
-            <span className="min-w-0 flex-1 [overflow-wrap:anywhere]">
-              {SAFE_URL.test(t.url ?? '') ? (
-                <a href={t.url} target="_blank" rel="noreferrer" className="link text-fg">
-                  {t.name}
-                  <span className="sr-only"> (opens last.fm in a new tab)</span>
-                </a>
-              ) : (
-                <span className="text-fg">{t.name}</span>
-              )}
-              <span className="block text-[13px] text-fg-dim">{t.artist}</span>
-            </span>
-            <span className="shrink-0 font-mono text-[12px] tabular-nums text-fg-dim">{plural(t.plays, 'play')}</span>
-          </li>
-        ))}
-      </ol>
-    </>
-  );
-}
-
 /** One week's digest file as props. */
 export function DigestView({ digest }) {
   return (
@@ -503,9 +471,6 @@ export function DigestView({ digest }) {
         </Card>
         <Card title="git">
           <GitCard g={digest.git} />
-        </Card>
-        <Card title="last.fm">
-          <MusicCard m={digest.lastfm} />
         </Card>
       </div>
     </div>

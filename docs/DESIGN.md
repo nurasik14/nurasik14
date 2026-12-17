@@ -162,7 +162,7 @@ chrome (top bar, `:` command line, statusline, `## 01` headings, YAML).
   (time, share, a 3px bar at the share). `### digest`: mono week buttons
   (`aria-pressed`, the selected one outlined on `surface-2`, never amber;
   `in progress` written out for an incomplete week), the highlights, then
-  editor, git and last.fm columns (`auto-fit`, 16rem minimum). A repo's latest
+  editor and git columns (`auto-fit`, 16rem minimum). A repo's latest
   commit subjects sit behind a `▸` disclosure. A failed source is a dashed
   `∅ <source>: no data for this week` box. Categories use `info`, `ok`,
   `fg-dim`, then `line-strong` for "other", always beside a word and a

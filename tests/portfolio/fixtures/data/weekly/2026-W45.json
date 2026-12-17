@@ -329,47 +329,10 @@
       "2026-11-08": 2
     }
   },
-  "lastfm": {
-    "user": "Nurasik",
-    "scrobbles": 500,
-    "tracks": [
-      {
-        "name": "泡泡",
-        "artist": "牛佳钰",
-        "plays": 10,
-        "url": "https://www.last.fm/music/%E7%89%9B%E4%BD%B3%E9%92%B0/_/%E6%B3%A1%E6%B3%A1"
-      },
-      {
-        "name": "Can't Take My Eyes Off You",
-        "artist": "College Music",
-        "plays": 7,
-        "url": "https://www.last.fm/music/College+Music/_/Can%27t+Take+My+Eyes+Off+You"
-      },
-      {
-        "name": "Essence - I tried (ft. Shiloh)",
-        "artist": "Ambition",
-        "plays": 6,
-        "url": "https://www.last.fm/music/Ambition/_/Essence+-+I+tried+(ft.+Shiloh)"
-      },
-      {
-        "name": "Fatboibari ~ moonlight shawty 🌙💓",
-        "artist": "fatboibari",
-        "plays": 5,
-        "url": "https://www.last.fm/music/fatboibari/_/Fatboibari+~+moonlight+shawty+%F0%9F%8C%99%F0%9F%92%93"
-      },
-      {
-        "name": "Night Sweats",
-        "artist": "EMCEE",
-        "plays": 5,
-        "url": "https://www.last.fm/music/EMCEE/_/Night+Sweats"
-      }
-    ]
-  },
   "highlights": [
     "19h 00m in the editor over 6 days; most on overworld-hyprland (5h 42m).",
     "AI Coding 100%.",
     "Languages: Markdown, Bash, Python.",
-    "65 commits in 11 repos; busiest: overworld-hyprland (33).",
-    "On repeat: 泡泡 by 牛佳钰 (10 plays of 500 scrobbles)."
+    "65 commits in 11 repos; busiest: overworld-hyprland (33)."
   ]
 }

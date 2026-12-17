@@ -258,9 +258,6 @@
       "2026-11-29": 1
     }
   },
-  "lastfm": {
-    "error": "HTTPError: HTTP Error 403: Forbidden"
-  },
   "highlights": [
     "21h 36m in the editor over 7 days; most on nvim (8h 04m).",
     "AI Coding 92% / Coding 8%.",

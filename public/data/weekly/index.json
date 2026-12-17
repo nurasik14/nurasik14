@@ -8,8 +8,7 @@
       "complete": false,
       "file": "data/weekly/2026-W50.json",
       "coding_seconds": 72903,
-      "commits": 58,
-      "top_track": null
+      "commits": 58
     },
     {
       "week": "2026-W49",
@@ -18,8 +17,7 @@
       "complete": true,
       "file": "data/weekly/2026-W49.json",
       "coding_seconds": 62995,
-      "commits": 43,
-      "top_track": null
+      "commits": 43
     },
     {
       "week": "2026-W48",
@@ -28,8 +26,7 @@
       "complete": true,
       "file": "data/weekly/2026-W48.json",
       "coding_seconds": 77734,
-      "commits": 10,
-      "top_track": null
+      "commits": 10
     },
     {
       "week": "2026-W47",
@@ -38,8 +35,7 @@
       "complete": true,
       "file": "data/weekly/2026-W47.json",
       "coding_seconds": 86774,
-      "commits": 21,
-      "top_track": null
+      "commits": 21
     },
     {
       "week": "2026-W46",
@@ -48,8 +44,7 @@
       "complete": true,
       "file": "data/weekly/2026-W46.json",
       "coding_seconds": 115889,
-      "commits": 62,
-      "top_track": null
+      "commits": 62
     },
     {
       "week": "2026-W45",
@@ -58,8 +53,7 @@
       "complete": true,
       "file": "data/weekly/2026-W45.json",
       "coding_seconds": 68389,
-      "commits": 65,
-      "top_track": "泡泡 by 牛佳钰"
+      "commits": 65
     }
   ]
 }
