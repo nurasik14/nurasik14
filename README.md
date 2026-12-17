@@ -109,7 +109,6 @@ The hardware, privacy and "brain tier" plan (Pi -> laptop GPU -> cloud) is in
 | [**FlappyBird-RL**](https://github.com/nurasik14/FlappyBird-RL) | Double vs Dueling DQN. Best reward 53.1 after 168,126 episodes | PyTorch, Gymnasium |
 | [**mochi-pi**](https://github.com/nurasik14/mochi-pi) | Plan for an AI desk pet on a Raspberry Pi 5 that sees, talks and remembers locally (planning only, no code) | Raspberry Pi, YOLO, local LLMs |
 | [**Apothecaries-quests**](https://github.com/nurasik14/Apothecaries-quests) | Self-hosted quest journal: an LLM writes three real-life quests sized to your energy | TypeScript, Bun, Hono, Svelte |
-| [**lastfm-taste-mcp**](https://github.com/nurasik14/lastfm-taste-mcp) | Read-only MCP server that lets an agent explore your Last.fm listening history | Python, MCP |
 | [**OllamaSearch**](https://github.com/nurasik14/OllamaSearch) | Web search for a local LLM: native tool calling vs my own tool on self-hosted SearXNG | Python, Ollama, SearXNG |
 | [**Kazakh-RAG**](https://github.com/nurasik14/Kazakh-RAG) | Question answering over a Kazakh corpus, starting with a retriever (design phase) | Python, Hugging Face |
 | [**pygym**](https://github.com/nurasik14/pygym) | Team course project on PyPI (`pygym-cityu`): practise one Python function at a time; I added error-aware tips | Python, Ollama |

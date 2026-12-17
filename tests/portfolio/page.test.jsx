@@ -25,7 +25,8 @@ describe('config', () => {
       'train_dqn',
       'cityu_job_recommender',
       'overworld-hyprland',
-      'lastfm-taste-mcp',
+      'claimmap',
+      'mochi_pi',
       'apothecaries_quests',
       'ollama_search',
       'kazakh_rag',
@@ -50,9 +51,8 @@ describe('config', () => {
     const rag = PROJECTS.find((p) => p.name === 'kazakh_rag');
     expect(rag.input.repo).toBe('nurasik14/Kazakh-RAG');
     expect(rag.result).toBe('design phase; no code or results yet');
-    expect(PROJECTS.find((p) => p.name === 'overworld-hyprland').result).toBe('19 stars on GitHub');
-    expect(PROJECTS.find((p) => p.name === 'lastfm-taste-mcp').result).toBe('24 read-only tools');
-    expect(NOW.length).toBe(4);
+    expect(PROJECTS.find((p) => p.name === 'overworld-hyprland').result).toBe('20 stars on GitHub');
+    expect(NOW.length).toBe(7);
     for (const t of ['hermes agent', 'claude code', 'mcp', 'svelte', 'bun', 'hono', 'qml / quickshell']) {
       expect(TOOLS.map((x) => x[0])).toContain(t);
     }
@@ -159,7 +159,7 @@ describe('projects', () => {
       expect(html).toContain(`aria-controls="project-${p.id}-panel"`);
     }
     expect(html.match(/aria-expanded="false"/g)).toHaveLength(PROJECTS.length);
-    expect(html.match(/class="pinned-details"/g)).toHaveLength(7);
+    expect(html.match(/class="pinned-details"/g)).toHaveLength(PROJECTS.filter((p) => p.status !== 'archived').length);
   });
   test('names link to their repos; status is a word, not just colour', () => {
     expect(html).toContain('href="https://github.com/nurasik14/overworld-hyprland"');

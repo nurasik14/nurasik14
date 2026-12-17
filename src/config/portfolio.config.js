@@ -202,24 +202,6 @@ export const PROJECTS = [
     stats: { empty: 'nothing built yet', note: 'The repo holds the plan, hardware list and design decisions.' },
   },
   {
-    id: 'lastfm',
-    name: 'lastfm-taste-mcp',
-    status: 'complete',
-    result: '24 read-only tools',
-    stack: ['python', 'mcp'],
-    description:
-      'A read-only MCP server that lets an AI agent look at your Last.fm listening history: this week, most-played songs, loved tracks and similar music.',
-    inputFile: 'server.yaml',
-    input: {
-      protocol: 'mcp',
-      source: 'Last.fm',
-      access: 'read-only',
-      tools: 24,
-      repo: 'nurasik14/lastfm-taste-mcp',
-    },
-    stats: { empty: 'tool server, no benchmark', note: 'Nothing is measured here; the repo has the code.' },
-  },
-  {
     id: 'quests',
     name: 'apothecaries_quests',
     status: 'complete',
