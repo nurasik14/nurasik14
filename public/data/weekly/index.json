@@ -1,14 +1,23 @@
 {
-  "generated": "2026-12-13T14:00:22+00:00",
+  "generated": "2026-12-20T14:00:36+00:00",
   "weeks": [
+    {
+      "week": "2026-W51",
+      "start": "2026-12-14",
+      "end": "2026-12-20",
+      "complete": false,
+      "file": "data/weekly/2026-W51.json",
+      "coding_seconds": 47597,
+      "commits": 0
+    },
     {
       "week": "2026-W50",
       "start": "2026-12-07",
       "end": "2026-12-13",
-      "complete": false,
+      "complete": true,
       "file": "data/weekly/2026-W50.json",
-      "coding_seconds": 72903,
-      "commits": 58
+      "coding_seconds": 73266,
+      "commits": 0
     },
     {
       "week": "2026-W49",

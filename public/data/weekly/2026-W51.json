@@ -1,0 +1,194 @@
+{
+  "week": "2026-W51",
+  "start": "2026-12-14",
+  "end": "2026-12-20",
+  "complete": false,
+  "generated": "2026-12-20T14:00:36+00:00",
+  "timezone": "Asia/Hong_Kong",
+  "wakatime": {
+    "total_seconds": 47597,
+    "daily_average_seconds": 6800,
+    "active_days": 5,
+    "categories": [
+      {
+        "name": "AI Coding",
+        "seconds": 47597,
+        "percent": 100.0
+      }
+    ],
+    "projects": [
+      {
+        "name": "Hermes Vault",
+        "seconds": 27891,
+        "percent": 58.6
+      },
+      {
+        "name": "hermes-agent",
+        "seconds": 6263,
+        "percent": 13.2
+      },
+      {
+        "name": "nurasik12",
+        "seconds": 3599,
+        "percent": 7.6
+      },
+      {
+        "name": "Unknown Project",
+        "seconds": 3570,
+        "percent": 7.5
+      },
+      {
+        "name": "scripts",
+        "seconds": 2513,
+        "percent": 5.3
+      },
+      {
+        "name": "Today",
+        "seconds": 1882,
+        "percent": 4.0
+      },
+      {
+        "name": "hermes",
+        "seconds": 883,
+        "percent": 1.9
+      },
+      {
+        "name": "overworld-hyprland",
+        "seconds": 682,
+        "percent": 1.4
+      },
+      {
+        "name": "cron",
+        "seconds": 114,
+        "percent": 0.2
+      },
+      {
+        "name": "watcher",
+        "seconds": 89,
+        "percent": 0.2
+      },
+      {
+        "name": "outlook.office365.com",
+        "seconds": 69,
+        "percent": 0.1
+      },
+      {
+        "name": "quest-data",
+        "seconds": 33,
+        "percent": 0.1
+      }
+    ],
+    "languages": [
+      {
+        "name": "Markdown",
+        "seconds": 23746,
+        "percent": 49.9
+      },
+      {
+        "name": "Python",
+        "seconds": 3150,
+        "percent": 6.6
+      },
+      {
+        "name": "YAML",
+        "seconds": 2149,
+        "percent": 4.5
+      },
+      {
+        "name": "Text",
+        "seconds": 1220,
+        "percent": 2.6
+      },
+      {
+        "name": "QML",
+        "seconds": 395,
+        "percent": 0.8
+      },
+      {
+        "name": "JSON",
+        "seconds": 336,
+        "percent": 0.7
+      },
+      {
+        "name": "Bash",
+        "seconds": 60,
+        "percent": 0.1
+      },
+      {
+        "name": "Other",
+        "seconds": 16540,
+        "percent": 34.8
+      }
+    ],
+    "editors": [
+      {
+        "name": "Hermes Agent",
+        "seconds": 47194,
+        "percent": 99.2
+      },
+      {
+        "name": "Hermes",
+        "seconds": 402,
+        "percent": 0.8
+      }
+    ],
+    "days": [
+      {
+        "date": "2026-12-14",
+        "seconds": 9782,
+        "categories": {
+          "AI Coding": 9782
+        }
+      },
+      {
+        "date": "2026-12-15",
+        "seconds": 5608,
+        "categories": {
+          "AI Coding": 5608
+        }
+      },
+      {
+        "date": "2026-12-16",
+        "seconds": 4256,
+        "categories": {
+          "AI Coding": 4256
+        }
+      },
+      {
+        "date": "2026-12-17",
+        "seconds": 27584,
+        "categories": {
+          "AI Coding": 27584
+        }
+      },
+      {
+        "date": "2026-12-18",
+        "seconds": 367,
+        "categories": {
+          "AI Coding": 367
+        }
+      },
+      {
+        "date": "2026-12-19",
+        "seconds": 0,
+        "categories": {}
+      },
+      {
+        "date": "2026-12-20",
+        "seconds": 0,
+        "categories": {}
+      }
+    ]
+  },
+  "git": {
+    "total": 0,
+    "repos": [],
+    "per_day": {}
+  },
+  "highlights": [
+    "13h 13m in the editor over 5 days; most on Hermes Vault (7h 45m).",
+    "AI Coding 100%.",
+    "Languages: Markdown, Python, YAML.",
+    "No commits this week."
+  ]
+}

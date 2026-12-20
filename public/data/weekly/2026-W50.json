@@ -2,25 +2,25 @@
   "week": "2026-W50",
   "start": "2026-12-07",
   "end": "2026-12-13",
-  "complete": false,
-  "generated": "2026-12-13T14:00:22+00:00",
+  "complete": true,
+  "generated": "2026-12-20T14:00:38+00:00",
   "timezone": "Asia/Hong_Kong",
   "wakatime": {
-    "total_seconds": 72903,
-    "daily_average_seconds": 10415,
+    "total_seconds": 73266,
+    "daily_average_seconds": 10467,
     "active_days": 7,
     "categories": [
       {
         "name": "AI Coding",
-        "seconds": 72903,
+        "seconds": 73266,
         "percent": 100.0
       }
     ],
     "projects": [
       {
         "name": "Hermes Vault",
-        "seconds": 34660,
-        "percent": 47.5
+        "seconds": 35050,
+        "percent": 47.8
       },
       {
         "name": "overworld-hyprland",
@@ -34,18 +34,18 @@
       },
       {
         "name": "Unknown Project",
-        "seconds": 3357,
+        "seconds": 3360,
         "percent": 4.6
-      },
-      {
-        "name": "hermes",
-        "seconds": 3106,
-        "percent": 4.3
       },
       {
         "name": "Downloads",
         "seconds": 2851,
         "percent": 3.9
+      },
+      {
+        "name": "hermes",
+        "seconds": 2409,
+        "percent": 3.3
       },
       {
         "name": "quest-journal",
@@ -79,25 +79,25 @@
       },
       {
         "name": "Other",
-        "seconds": 9233,
-        "percent": 12.7
+        "seconds": 9892,
+        "percent": 13.5
       }
     ],
     "languages": [
       {
         "name": "Markdown",
-        "seconds": 29614,
-        "percent": 40.6
+        "seconds": 29965,
+        "percent": 40.9
       },
       {
         "name": "Python",
         "seconds": 4720,
-        "percent": 6.5
+        "percent": 6.4
       },
       {
         "name": "QML",
         "seconds": 4558,
-        "percent": 6.3
+        "percent": 6.2
       },
       {
         "name": "Text",
@@ -127,7 +127,7 @@
       {
         "name": "TypeScript",
         "seconds": 475,
-        "percent": 0.7
+        "percent": 0.6
       },
       {
         "name": "Image (png)",
@@ -146,24 +146,24 @@
       },
       {
         "name": "Other",
-        "seconds": 25752,
-        "percent": 35.3
+        "seconds": 25764,
+        "percent": 35.2
       }
     ],
     "editors": [
       {
         "name": "Hermes Agent",
-        "seconds": 70436,
-        "percent": 96.6
+        "seconds": 70701,
+        "percent": 96.5
       },
       {
         "name": "Claude Code",
-        "seconds": 1358,
-        "percent": 1.9
+        "seconds": 1439,
+        "percent": 2.0
       },
       {
         "name": "Hermes",
-        "seconds": 796,
+        "seconds": 813,
         "percent": 1.1
       },
       {
@@ -217,60 +217,22 @@
       },
       {
         "date": "2026-12-13",
-        "seconds": 4488,
+        "seconds": 4851,
         "categories": {
-          "AI Coding": 4488
+          "AI Coding": 4851
         }
       }
     ]
   },
   "git": {
-    "total": 58,
-    "repos": [
-      {
-        "name": "Hermes Vault",
-        "commits": 55,
-        "active_days": 7,
-        "latest": [
-          "Music mood: Hermes Queue snapshot and Low Cortisol Romance playlist",
-          "Log 12-12 part-time work hours",
-          "nightly sync 2026-12-12",
-          "Oracle: card holder list, corrected free tier limits",
-          "Intact interview invite"
-        ]
-      },
-      {
-        "name": "overworld-hyprland",
-        "commits": 2,
-        "active_days": 1,
-        "latest": [
-          "README: what needs outside services; brightness finds the repo wherever it is cloned",
-          "Goals card, weekly and daily quests, earned XP and drinkable potions"
-        ]
-      },
-      {
-        "name": "quest-journal",
-        "commits": 1,
-        "active_days": 1,
-        "latest": [
-          "M7: grounded morning quests from the vault, split into To-dos and For fun"
-        ]
-      }
-    ],
-    "per_day": {
-      "2026-12-07": 11,
-      "2026-12-08": 4,
-      "2026-12-09": 11,
-      "2026-12-10": 14,
-      "2026-12-11": 7,
-      "2026-12-12": 7,
-      "2026-12-13": 4
-    }
+    "total": 0,
+    "repos": [],
+    "per_day": {}
   },
   "highlights": [
-    "20h 15m in the editor over 7 days; most on Hermes Vault (9h 38m).",
+    "20h 21m in the editor over 7 days; most on Hermes Vault (9h 44m).",
     "AI Coding 100%.",
     "Languages: Markdown, Python, QML.",
-    "58 commits in 3 repos; busiest: Hermes Vault (55)."
+    "No commits this week."
   ]
 }
