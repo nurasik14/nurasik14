@@ -2,8 +2,8 @@
   "week": "2026-W51",
   "start": "2026-12-14",
   "end": "2026-12-20",
-  "complete": false,
-  "generated": "2026-12-20T14:00:36+00:00",
+  "complete": true,
+  "generated": "2026-12-27T14:01:10+00:00",
   "timezone": "Asia/Hong_Kong",
   "wakatime": {
     "total_seconds": 47597,
@@ -19,8 +19,8 @@
     "projects": [
       {
         "name": "Hermes Vault",
-        "seconds": 27891,
-        "percent": 58.6
+        "seconds": 29052,
+        "percent": 61.0
       },
       {
         "name": "hermes-agent",
@@ -33,14 +33,14 @@
         "percent": 7.6
       },
       {
-        "name": "Unknown Project",
-        "seconds": 3570,
-        "percent": 7.5
-      },
-      {
         "name": "scripts",
         "seconds": 2513,
         "percent": 5.3
+      },
+      {
+        "name": "Unknown Project",
+        "seconds": 2409,
+        "percent": 5.1
       },
       {
         "name": "Today",
@@ -81,8 +81,8 @@
     "languages": [
       {
         "name": "Markdown",
-        "seconds": 23746,
-        "percent": 49.9
+        "seconds": 24907,
+        "percent": 52.3
       },
       {
         "name": "Python",
@@ -116,20 +116,20 @@
       },
       {
         "name": "Other",
-        "seconds": 16540,
-        "percent": 34.8
+        "seconds": 15380,
+        "percent": 32.3
       }
     ],
     "editors": [
       {
         "name": "Hermes Agent",
-        "seconds": 47194,
-        "percent": 99.2
+        "seconds": 47144,
+        "percent": 99.0
       },
       {
         "name": "Hermes",
-        "seconds": 402,
-        "percent": 0.8
+        "seconds": 453,
+        "percent": 1.0
       }
     ],
     "days": [
@@ -181,14 +181,53 @@
     ]
   },
   "git": {
-    "total": 0,
-    "repos": [],
-    "per_day": {}
+    "total": 33,
+    "repos": [
+      {
+        "name": "Hermes Vault",
+        "commits": 28,
+        "active_days": 6,
+        "latest": [
+          "nightly sync 2026-12-20",
+          "nightly sync 2026-12-18",
+          "nightly sync 2026-12-18 (laptop catch-up)",
+          "nightly sync: untrack Syncthing dirs, remirror day data on laptop",
+          "nightly sync 2026-12-18"
+        ]
+      },
+      {
+        "name": "nurasik14",
+        "commits": 4,
+        "active_days": 2,
+        "latest": [
+          "weekly digest 2026-W51",
+          "news: 2026-12-11",
+          "projects: drop lastfm-taste-mcp; tests match current config",
+          "weekly: drop Last.fm"
+        ]
+      },
+      {
+        "name": "overworld-hyprland",
+        "commits": 1,
+        "active_days": 1,
+        "latest": [
+          "Goals: up/down arrows on a hovered habit"
+        ]
+      }
+    ],
+    "per_day": {
+      "2026-12-14": 6,
+      "2026-12-15": 4,
+      "2026-12-16": 5,
+      "2026-12-17": 9,
+      "2026-12-18": 7,
+      "2026-12-20": 2
+    }
   },
   "highlights": [
-    "13h 13m in the editor over 5 days; most on Hermes Vault (7h 45m).",
+    "13h 13m in the editor over 5 days; most on Hermes Vault (8h 04m).",
     "AI Coding 100%.",
     "Languages: Markdown, Python, YAML.",
-    "No commits this week."
+    "33 commits in 3 repos; busiest: Hermes Vault (28)."
   ]
 }

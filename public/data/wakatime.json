@@ -1,185 +1,94 @@
 {
   "source": "wakatime",
-  "generated": "2026-12-20T14:00:39+00:00",
+  "generated": "2026-12-27T14:01:11+00:00",
   "timezone": "Asia/Hong_Kong",
   "range": {
-    "start": "2026-12-13",
-    "end": "2026-12-19",
+    "start": "2026-12-20",
+    "end": "2026-12-26",
     "days": 7
   },
-  "total_seconds": 52448,
-  "daily_average_seconds": 7493,
-  "active_days": 6,
+  "total_seconds": 40698,
+  "daily_average_seconds": 5814,
+  "active_days": 3,
   "categories": [
     {
-      "name": "AI Coding",
-      "seconds": 52448,
+      "name": "Coding",
+      "seconds": 40698,
       "percent": 100.0
     }
   ],
   "projects": [
     {
-      "name": "Hermes Vault",
-      "seconds": 30430,
-      "percent": 58.0
-    },
-    {
-      "name": "hermes-agent",
-      "seconds": 6263,
-      "percent": 11.9
-    },
-    {
-      "name": "nurasik12",
-      "seconds": 3727,
-      "percent": 7.1
-    },
-    {
       "name": "Unknown Project",
-      "seconds": 3705,
-      "percent": 7.1
+      "seconds": 31768,
+      "percent": 78.1
     },
     {
-      "name": "overworld-hyprland",
-      "seconds": 2723,
-      "percent": 5.2
-    },
-    {
-      "name": "scripts",
-      "seconds": 2513,
-      "percent": 4.8
-    },
-    {
-      "name": "Today",
-      "seconds": 1882,
-      "percent": 3.6
-    },
-    {
-      "name": "hermes",
-      "seconds": 883,
-      "percent": 1.7
-    },
-    {
-      "name": "cron",
-      "seconds": 114,
-      "percent": 0.2
-    },
-    {
-      "name": "watcher",
-      "seconds": 89,
-      "percent": 0.2
-    },
-    {
-      "name": "outlook.office365.com",
-      "seconds": 69,
-      "percent": 0.1
-    },
-    {
-      "name": "quest-data",
-      "seconds": 33,
-      "percent": 0.1
+      "name": "bot_controls",
+      "seconds": 8930,
+      "percent": 21.9
     }
   ],
   "languages": [
     {
-      "name": "Markdown",
-      "seconds": 25693,
-      "percent": 49.0
-    },
-    {
       "name": "Python",
-      "seconds": 3150,
-      "percent": 6.0
+      "seconds": 40203,
+      "percent": 98.8
     },
     {
-      "name": "YAML",
-      "seconds": 2149,
-      "percent": 4.1
-    },
-    {
-      "name": "QML",
-      "seconds": 1400,
-      "percent": 2.7
-    },
-    {
-      "name": "Text",
-      "seconds": 1220,
-      "percent": 2.3
-    },
-    {
-      "name": "Bash",
-      "seconds": 1096,
-      "percent": 2.1
-    },
-    {
-      "name": "JSON",
-      "seconds": 336,
-      "percent": 0.6
-    },
-    {
-      "name": "Other",
-      "seconds": 17403,
-      "percent": 33.2
+      "name": "tutor",
+      "seconds": 495,
+      "percent": 1.2
     }
   ],
   "editors": [
     {
-      "name": "Hermes Agent",
-      "seconds": 51958,
-      "percent": 99.1
-    },
-    {
-      "name": "Hermes",
-      "seconds": 489,
-      "percent": 0.9
+      "name": "Neovim",
+      "seconds": 40698,
+      "percent": 100.0
     }
   ],
   "days": [
     {
-      "date": "2026-12-13",
-      "seconds": 4851,
-      "categories": {
-        "AI Coding": 4851
-      }
-    },
-    {
-      "date": "2026-12-14",
-      "seconds": 9782,
-      "categories": {
-        "AI Coding": 9782
-      }
-    },
-    {
-      "date": "2026-12-15",
-      "seconds": 5608,
-      "categories": {
-        "AI Coding": 5608
-      }
-    },
-    {
-      "date": "2026-12-16",
-      "seconds": 4256,
-      "categories": {
-        "AI Coding": 4256
-      }
-    },
-    {
-      "date": "2026-12-17",
-      "seconds": 27584,
-      "categories": {
-        "AI Coding": 27584
-      }
-    },
-    {
-      "date": "2026-12-18",
-      "seconds": 367,
-      "categories": {
-        "AI Coding": 367
-      }
-    },
-    {
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "seconds": 0,
       "categories": {}
+    },
+    {
+      "date": "2026-12-21",
+      "seconds": 0,
+      "categories": {}
+    },
+    {
+      "date": "2026-12-22",
+      "seconds": 0,
+      "categories": {}
+    },
+    {
+      "date": "2026-12-23",
+      "seconds": 0,
+      "categories": {}
+    },
+    {
+      "date": "2026-12-24",
+      "seconds": 16335,
+      "categories": {
+        "Coding": 16335
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "seconds": 14994,
+      "categories": {
+        "Coding": 14994
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "seconds": 9369,
+      "categories": {
+        "Coding": 9369
+      }
     }
   ]
 }
